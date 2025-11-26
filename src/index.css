@@ -190,7 +190,7 @@ body {
         .content {
             @apply grid grid-cols-1 lg:grid-cols-12 gap-5;
 
-            h2 {
+            h3 {
                 @apply text-5xl md:text-6xl font-modern-negra max-w-lg;
             }
 
